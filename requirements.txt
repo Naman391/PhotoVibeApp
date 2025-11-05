@@ -1,0 +1,12 @@
+flask
+flask-cors
+spotipy
+transformers
+torch
+aiohttp
+scikit-learn
+numpy
+pandas
+streamlit
+python-dotenv
+Pillow
